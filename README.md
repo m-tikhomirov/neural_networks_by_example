@@ -1,3 +1,7 @@
+<p align="left">
+  <img src="logo.png" width="900">
+</p>
+
 # Neural Networks by Example
 
 Neural networks become easier to understand when every larger program is built from
