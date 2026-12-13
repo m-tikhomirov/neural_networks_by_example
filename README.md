@@ -52,6 +52,19 @@ top to bottom.
 - [Afterword: from dense networks to modern architectures](AFTERWORD.md) connects
   the course to convolutions, architecture choices, and language models.
 
+## Companion: Andrej Karpathy's lectures as notebooks
+
+Not part of this course. [`karpathy_lectures/`](karpathy_lectures/README.md) holds
+read-along notebooks of two lectures by [Andrej Karpathy](https://karpathy.ai/): his
+words and code, transcribed from the videos, with links to the originals.
+
+- [Building micrograd](karpathy_lectures/micrograd.ipynb)
+  (▶ [video](https://www.youtube.com/watch?v=VMj-3S1tku0)) writes a tiny autograd engine
+  by hand: the backpropagation of Part 7 and the autograd of Part 9, from scratch.
+- [Deep Dive into LLMs like ChatGPT](karpathy_lectures/deep_dive_into_llms.ipynb)
+  (▶ [video](https://www.youtube.com/watch?v=7xTGNNLPyMI)) follows the full training stack
+  of a language model, picking up where the Afterword leaves off.
+
 ## Running the notebooks
 
 The saved outputs make the course readable without executing anything. To run and
